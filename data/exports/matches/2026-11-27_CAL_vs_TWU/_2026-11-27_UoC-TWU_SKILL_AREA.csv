@@ -1,0 +1,32 @@
+match_id,match_date,team,team_role,export_type,section,evaluation_code,outcome,event_count,denominator,percentage,opponent,metric_name,numerator,metric_value,metric_formula,benchmark_side
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,skill_outcome,Attack,!,In play,15,125,12,Trinity Western University,,,,,
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,skill_outcome,Attack,#,Kills,39,125,31.2,Trinity Western University,,,,,
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,skill_outcome,Attack,+,In play,6,125,4.8,Trinity Western University,,,,,
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,skill_outcome,Attack,-,In play,44,125,35.2,Trinity Western University,,,,,
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,skill_outcome,Attack,/,Blocked,9,125,7.2,Trinity Western University,,,,,
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,skill_outcome,Attack,=,Errors,12,125,9.6,Trinity Western University,,,,,
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,skill_outcome,Reception,!,Medium,14,77,18.181818181818183,Trinity Western University,,,,,
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,skill_outcome,Reception,#,Good pass,6,77,7.792207792207792,Trinity Western University,,,,,
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,skill_outcome,Reception,+,Good pass,15,77,19.48051948051948,Trinity Western University,,,,,
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,skill_outcome,Reception,-,Out-of-system,20,77,25.974025974025974,Trinity Western University,,,,,
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,skill_outcome,Reception,/,Overpass,12,77,15.584415584415584,Trinity Western University,,,,,
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,skill_outcome,Reception,=,Aced,10,77,12.987012987012987,Trinity Western University,,,,,
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,skill_outcome,Block,!,Fulfilled,15,60,25,Trinity Western University,,,,,
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,skill_outcome,Block,#,Stuff,5,60,8.333333333333334,Trinity Western University,,,,,
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,skill_outcome,Block,+,Positive,20,60,33.333333333333336,Trinity Western University,,,,,
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,skill_outcome,Block,-,Negative,3,60,5,Trinity Western University,,,,,
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,skill_outcome,Block,=,Errors,17,60,28.333333333333332,Trinity Western University,,,,,
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,skill_outcome,Serve,!,Medium,15,76,19.736842105263158,Trinity Western University,,,,,
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,skill_outcome,Serve,#,Aces,5,76,6.578947368421052,Trinity Western University,,,,,
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,skill_outcome,Serve,+,OOS Pass,14,76,18.42105263157895,Trinity Western University,,,,,
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,skill_outcome,Serve,-,Good Pass,25,76,32.89473684210526,Trinity Western University,,,,,
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,skill_outcome,Serve,/,Overpass,6,76,7.894736842105263,Trinity Western University,,,,,
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,skill_outcome,Serve,=,Serve Error,11,76,14.473684210526315,Trinity Western University,,,,,
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,skill_outcome,Dig,+,In play,56,97,57.7319587628866,Trinity Western University,,,,,
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,skill_outcome,Dig,-,In play,2,97,2.0618556701030926,Trinity Western University,,,,,
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,skill_outcome,Dig,/,In play,15,97,15.463917525773196,Trinity Western University,,,,,
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,skill_outcome,Dig,=,Dig errors,24,97,24.742268041237114,Trinity Western University,,,,,
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,benchmark,Serve,,,,76,,Trinity Western University,Disruption %,19,25,(Own aces + opponent '-' receptions while this team serves) / own total serves * 100,UofC value
+_2026_11_27_uoc_twu,2026-11-27,University of Calgary,UofC,benchmark,Defense,,,,73,,Trinity Western University,Conversion %,12,16.438356164383563,"Successful dig -> set -> kill sequences / playable digs (+, -, /) * 100",UofC value
+_2026_11_27_uoc_twu,2026-11-27,Trinity Western University,Opponent,benchmark,Serve,,,,94,,University of Calgary,Disruption %,30,31.914893617021278,(Own aces + opponent '-' receptions while this team serves) / own total serves * 100,Opponent value
+_2026_11_27_uoc_twu,2026-11-27,Trinity Western University,Opponent,benchmark,Defense,,,,65,,University of Calgary,Conversion %,22,33.84615384615385,"Successful dig -> set -> kill sequences / playable digs (+, -, /) * 100",Opponent value
