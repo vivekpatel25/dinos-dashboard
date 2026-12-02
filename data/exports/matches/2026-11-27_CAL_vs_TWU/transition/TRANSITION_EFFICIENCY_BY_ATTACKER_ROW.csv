@@ -1,0 +1,5 @@
+match_id,transition_trigger_type,attacker_front_back_status,attack_attempts,rallies,kills,attack_errors_or_blocked,positive_attacks,attack_efficiency,uofc_rally_wins,rally_point_conversion,attack_record_rally_win_rate,phase_discrepancies
+_2026_11_27_uoc_twu,DIG,Front Row,55,35,12,10,2,0.03636363636363636,12,0.34285714285714286,0.2909090909090909,0
+_2026_11_27_uoc_twu,RECEPTION_FIRST_BALL,Front Row,53,53,24,9,2,0.2830188679245283,30,0.5660377358490566,0.5660377358490566,0
+_2026_11_27_uoc_twu,FREEBALL,Front Row,10,8,1,2,0,-0.1,2,0.25,0.2,0
+_2026_11_27_uoc_twu,NO_LINKED_SET,Front Row,4,4,1,0,1,0.25,2,0.5,0.5,0

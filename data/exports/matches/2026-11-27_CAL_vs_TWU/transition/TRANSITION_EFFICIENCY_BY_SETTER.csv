@@ -1,0 +1,16 @@
+match_id,transition_trigger_type,linked_set_player_name,attack_attempts,rallies,kills,attack_errors_or_blocked,positive_attacks,attack_efficiency,uofc_rally_wins,rally_point_conversion,attack_record_rally_win_rate,phase_discrepancies
+_2026_11_27_uoc_twu,RECEPTION_FIRST_BALL,Anya Fehr,46,46,21,8,1,0.2826086956521739,27,0.5869565217391305,0.5869565217391305,0
+_2026_11_27_uoc_twu,DIG,Anya Fehr,36,27,8,7,2,0.027777777777777776,9,0.3333333333333333,0.3333333333333333,0
+_2026_11_27_uoc_twu,DIG,Evvia Belireau,8,8,3,2,0,0.125,3,0.375,0.375,0
+_2026_11_27_uoc_twu,FREEBALL,Anya Fehr,7,5,1,0,0,0.14285714285714285,2,0.4,0.2857142857142857,0
+_2026_11_27_uoc_twu,DIG,Narelle Arnold,4,4,1,0,0,0.25,1,0.25,0.25,0
+_2026_11_27_uoc_twu,NO_LINKED_SET,,4,4,1,0,1,0.25,2,0.5,0.5,0
+_2026_11_27_uoc_twu,RECEPTION_FIRST_BALL,Madden Hansen,4,4,2,1,1,0.25,2,0.5,0.5,0
+_2026_11_27_uoc_twu,DIG,Princess Dacanay,3,1,0,0,0,0,0,0,0,0
+_2026_11_27_uoc_twu,DIG,Courtney Webber,2,1,0,0,0,0,0,0,0,0
+_2026_11_27_uoc_twu,FREEBALL,Evvia Belireau,2,2,0,1,0,-0.5,0,0,0,0
+_2026_11_27_uoc_twu,RECEPTION_FIRST_BALL,Evvia Belireau,2,2,0,0,0,0,0,0,0,0
+_2026_11_27_uoc_twu,DIG,Leni Blanke,1,1,0,0,0,0,0,0,0,0
+_2026_11_27_uoc_twu,DIG,Madden Hansen,1,1,0,1,0,-1,0,0,0,0
+_2026_11_27_uoc_twu,FREEBALL,Madden Hansen,1,1,0,1,0,-1,0,0,0,0
+_2026_11_27_uoc_twu,RECEPTION_FIRST_BALL,Julia Tuckwood,1,1,1,0,0,1,1,1,1,0
