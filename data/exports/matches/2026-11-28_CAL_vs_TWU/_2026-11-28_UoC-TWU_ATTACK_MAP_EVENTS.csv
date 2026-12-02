@@ -1,0 +1,116 @@
+Season,Match_ID,Source_File,Team,Point_ID,Event_Order,Player_ID,Player_Number,Player_Name,Player,Attack_Code,Attack_Type,Evaluation_Code,Evaluation,Attack_Outcome,Attack_Phase,Is_First_Ball,Is_Transition,Start_Zone,End_Zone,End_Subzone
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,0,138,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,X1,High ball z4,#,Winning attack,Kill,Transition sideout,FALSE,TRUE,4,2,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,4,158,TUC-JUL,15,Julia Tuckwood,#15 - Julia Tuckwood,XX,Super in z4,+,"Positive, good attack",Positive,Reception,TRUE,FALSE,4,5,A
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,4,160,TUC-JUL,15,Julia Tuckwood,#15 - Julia Tuckwood,ZX,Attack on Overpass,=,Error,Error,Transition sideout,FALSE,TRUE,3,1,A
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,5,166,ABU-CHR,2,Christine Abu,#2 - Christine Abu,C5,P?,#,Winning attack,Kill,Reception,TRUE,FALSE,3,9,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,6,176,TUC-JUL,15,Julia Tuckwood,#15 - Julia Tuckwood,XX,Super in z4,-,"Poor, easily dug",Negative,Transition breakpoint,FALSE,TRUE,4,5,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,8,194,SAJ-SON,8,Sona Sajeev,#8 - Sona Sajeev,XV,Super in z2,#,Winning attack,Kill,Transition breakpoint,FALSE,TRUE,2,3,D
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,9,203,SAJ-SON,8,Sona Sajeev,#8 - Sona Sajeev,X8,High ball z2,=,Error,Error,Transition breakpoint,FALSE,TRUE,2,9,A
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,10,210,ABU-CHR,2,Christine Abu,#2 - Christine Abu,C8,Slide to pin,#,Winning attack,Kill,Reception,TRUE,FALSE,2,6,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,14,230,TUC-JUL,15,Julia Tuckwood,#15 - Julia Tuckwood,X1,High ball z4,-,"Poor, easily dug",Negative,Reception,TRUE,FALSE,4,2,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,14,239,SAJ-SON,8,Sona Sajeev,#8 - Sona Sajeev,XV,Super in z2,!,Blocked for reattack,In Play,Transition sideout,FALSE,TRUE,2,4,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,14,243,TUC-JUL,15,Julia Tuckwood,#15 - Julia Tuckwood,X1,High ball z4,-,"Poor, easily dug",Negative,Transition sideout,FALSE,TRUE,4,3,A
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,17,267,SAJ-SON,8,Sona Sajeev,#8 - Sona Sajeev,XV,Super in z2,#,Winning attack,Kill,Reception,TRUE,FALSE,2,4,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,19,281,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,X1,High ball z4,-,"Poor, easily dug",Negative,Reception,TRUE,FALSE,4,2,D
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,19,287,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,X1,High ball z4,#,Winning attack,Kill,Transition sideout,FALSE,TRUE,4,5,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,21,299,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,X1,High ball z4,/,Blocked,Blocked,Reception,TRUE,FALSE,4,2,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,22,306,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,X1,High ball z4,#,Winning attack,Kill,Reception,TRUE,FALSE,4,1,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,23,317,TUC-JUL,15,Julia Tuckwood,#15 - Julia Tuckwood,X1,High ball z4,-,"Poor, easily dug",Negative,Transition breakpoint,FALSE,TRUE,4,1,D
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,24,332,BLA-LEN,1,Leni Blanke,#1 - Leni Blanke,X8,High ball z2,#,Winning attack,Kill,Reception,TRUE,FALSE,2,4,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,27,351,TUC-JUL,15,Julia Tuckwood,#15 - Julia Tuckwood,X1,High ball z4,=,Error,Error,Reception,TRUE,FALSE,4,5,D
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,30,361,ABU-CHR,2,Christine Abu,#2 - Christine Abu,C8,Slide to pin,/,Blocked,Blocked,Reception,TRUE,FALSE,2,4,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,35,379,SAJ-SON,8,Sona Sajeev,#8 - Sona Sajeev,X5,p2 attacker combination in front of setter,-,"Poor, easily dug",Negative,Reception,TRUE,FALSE,3,3,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,36,389,EVJ-REE,21,Reese Evjen,#21 - Reese Evjen,XX,Super in z4,-,"Poor, easily dug",Negative,Reception,TRUE,FALSE,4,2,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,36,396,ABU-CHR,2,Christine Abu,#2 - Christine Abu,C8,Slide to pin,-,"Poor, easily dug",Negative,Transition sideout,FALSE,TRUE,2,5,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,40,440,SAJ-SON,8,Sona Sajeev,#8 - Sona Sajeev,ZX,Attack on Overpass,#,Winning attack,Kill,Transition sideout,FALSE,TRUE,3,3,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,42,455,OLS-DAI,18,Daisy Olsen,#18 - Daisy Olsen,XV,Super in z2,#,Winning attack,Kill,Reception,TRUE,FALSE,2,4,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,44,471,OLS-DAI,18,Daisy Olsen,#18 - Daisy Olsen,XV,Super in z2,#,Winning attack,Kill,Reception,TRUE,FALSE,2,8,A
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,47,502,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,XX,Super in z4,#,Winning attack,Kill,Reception,TRUE,FALSE,4,2,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,49,517,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,X1,High ball z4,-,"Poor, easily dug",Negative,Reception,TRUE,FALSE,4,2,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,49,525,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,X1,High ball z4,#,Winning attack,Kill,Transition sideout,FALSE,TRUE,4,6,A
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,50,535,BLA-LEN,1,Leni Blanke,#1 - Leni Blanke,X8,High ball z2,=,Error,Error,Transition breakpoint,FALSE,TRUE,2,NA,NA
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,51,542,BLA-LEN,1,Leni Blanke,#1 - Leni Blanke,XV,Super in z2,#,Winning attack,Kill,Reception,TRUE,FALSE,2,4,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,54,568,KOM-KAL,11,Kalyssa Komori,#11 - Kalyssa Komori,X1,High ball z4,#,Winning attack,Kill,Transition sideout,FALSE,TRUE,4,8,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,57,585,SAJ-SON,8,Sona Sajeev,#8 - Sona Sajeev,X5,p2 attacker combination in front of setter,-,"Poor, easily dug",Negative,Reception,TRUE,FALSE,3,3,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,59,603,KOM-KAL,11,Kalyssa Komori,#11 - Kalyssa Komori,X1,High ball z4,-,"Poor, easily dug",Negative,Reception,TRUE,FALSE,4,5,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,60,616,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,XX,Super in z4,#,Winning attack,Kill,Transition breakpoint,FALSE,TRUE,4,1,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,72,681,ABU-CHR,2,Christine Abu,#2 - Christine Abu,C5,P?,!,Blocked for reattack,In Play,Transition breakpoint,FALSE,TRUE,3,3,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,72,685,KOM-KAL,11,Kalyssa Komori,#11 - Kalyssa Komori,X1,High ball z4,#,Winning attack,Kill,Transition breakpoint,FALSE,TRUE,4,7,A
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,73,693,ABU-CHR,2,Christine Abu,#2 - Christine Abu,C5,P?,#,Winning attack,Kill,Transition breakpoint,FALSE,TRUE,3,3,A
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,79,738,KOM-KAL,11,Kalyssa Komori,#11 - Kalyssa Komori,X1,High ball z4,!,Blocked for reattack,In Play,Transition breakpoint,FALSE,TRUE,4,2,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,79,741,SAJ-SON,8,Sona Sajeev,#8 - Sona Sajeev,Z3,Attack on 3rd Touch,=,Error,Error,Transition breakpoint,FALSE,TRUE,3,2,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,84,776,OLS-DAI,18,Daisy Olsen,#18 - Daisy Olsen,XV,Super in z2,#,Winning attack,Kill,Reception,TRUE,FALSE,2,7,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,85,786,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,XX,Super in z4,=,Error,Error,Transition breakpoint,FALSE,TRUE,4,1,A
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,86,800,BLA-LEN,1,Leni Blanke,#1 - Leni Blanke,XV,Super in z2,#,Winning attack,Kill,Reception,TRUE,FALSE,2,4,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,87,808,ABU-CHR,2,Christine Abu,#2 - Christine Abu,C5,P?,-,"Poor, easily dug",Negative,Transition breakpoint,FALSE,TRUE,3,3,A
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,89,825,BLA-LEN,1,Leni Blanke,#1 - Leni Blanke,XV,Super in z2,=,Error,Error,Reception,TRUE,FALSE,2,1,A
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,91,838,KOM-KAL,11,Kalyssa Komori,#11 - Kalyssa Komori,X1,High ball z4,#,Winning attack,Kill,Transition breakpoint,FALSE,TRUE,4,2,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,93,849,KOM-KAL,11,Kalyssa Komori,#11 - Kalyssa Komori,X1,High ball z4,-,"Poor, easily dug",Negative,Transition breakpoint,FALSE,TRUE,4,7,D
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,94,863,SAJ-SON,8,Sona Sajeev,#8 - Sona Sajeev,X8,High ball z2,-,"Poor, easily dug",Negative,Transition breakpoint,FALSE,TRUE,2,4,D
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,95,881,KOM-KAL,11,Kalyssa Komori,#11 - Kalyssa Komori,VX,High Ball Pipe,-,"Poor, easily dug",Negative,Reception,TRUE,FALSE,8,9,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,97,900,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,X1,High ball z4,/,Blocked,Blocked,Transition breakpoint,FALSE,TRUE,4,2,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,98,908,BLA-LEN,1,Leni Blanke,#1 - Leni Blanke,C8,Slide to pin,#,Winning attack,Kill,Reception,TRUE,FALSE,2,8,A
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,99,920,BLA-LEN,1,Leni Blanke,#1 - Leni Blanke,XV,Super in z2,!,Blocked for reattack,In Play,Transition breakpoint,FALSE,TRUE,2,4,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,100,932,ABU-CHR,2,Christine Abu,#2 - Christine Abu,C8,Slide to pin,#,Winning attack,Kill,Reception,TRUE,FALSE,2,4,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,104,966,ABU-CHR,2,Christine Abu,#2 - Christine Abu,C8,Slide to pin,#,Winning attack,Kill,Reception,TRUE,FALSE,2,4,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,106,977,KOM-KAL,11,Kalyssa Komori,#11 - Kalyssa Komori,X1,High ball z4,-,"Poor, easily dug",Negative,Reception,TRUE,FALSE,4,8,D
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,107,988,FEH-ANY,12,Anya Fehr,#12 - Anya Fehr,ZA,Setter  hit,-,"Poor, easily dug",Negative,Transition breakpoint,FALSE,TRUE,3,6,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,107,993,SAJ-SON,8,Sona Sajeev,#8 - Sona Sajeev,C8,Slide to pin,!,Blocked for reattack,In Play,Transition breakpoint,FALSE,TRUE,2,4,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,107,997,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,X1,High ball z4,-,"Poor, easily dug",Negative,Transition breakpoint,FALSE,TRUE,4,1,D
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,108,1013,FEH-ANY,12,Anya Fehr,#12 - Anya Fehr,ZZ,Setter Dump,-,"Poor, easily dug",Negative,Transition breakpoint,FALSE,TRUE,3,8,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,109,1023,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,XX,Super in z4,-,"Poor, easily dug",Negative,Reception,TRUE,FALSE,4,8,A
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,109,1029,SAJ-SON,8,Sona Sajeev,#8 - Sona Sajeev,C8,Slide to pin,-,"Poor, easily dug",Negative,Transition sideout,FALSE,TRUE,2,6,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,113,1050,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,X1,High ball z4,!,Blocked for reattack,In Play,Reception,TRUE,FALSE,4,2,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,113,1054,BLA-LEN,1,Leni Blanke,#1 - Leni Blanke,X8,High ball z2,-,"Poor, easily dug",Negative,Transition sideout,FALSE,TRUE,2,3,D
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,113,1061,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,XX,Super in z4,!,Blocked for reattack,In Play,Transition sideout,FALSE,TRUE,4,2,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,115,1080,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,X1,High ball z4,-,"Poor, easily dug",Negative,Reception,TRUE,FALSE,4,8,D
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,116,1091,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,X1,High ball z4,-,"Poor, easily dug",Negative,Reception,TRUE,FALSE,4,5,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,117,1100,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,XX,Super in z4,#,Winning attack,Kill,Reception,TRUE,FALSE,4,2,NA
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,119,1122,BLA-LEN,1,Leni Blanke,#1 - Leni Blanke,XV,Super in z2,#,Winning attack,Kill,Reception,TRUE,FALSE,2,1,D
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,120,1132,KOM-KAL,11,Kalyssa Komori,#11 - Kalyssa Komori,X1,High ball z4,=,Error,Error,Transition breakpoint,FALSE,TRUE,4,1,A
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,121,1140,ABU-CHR,2,Christine Abu,#2 - Christine Abu,X8,High ball z2,-,"Poor, easily dug",Negative,Reception,TRUE,FALSE,2,8,A
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,125,1196,KOM-KAL,11,Kalyssa Komori,#11 - Kalyssa Komori,XX,Super in z4,#,Winning attack,Kill,Reception,TRUE,FALSE,4,2,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,128,1215,OLS-DAI,18,Daisy Olsen,#18 - Daisy Olsen,X7,Inside z2,/,Blocked,Blocked,Reception,TRUE,FALSE,2,4,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,129,1221,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,XX,Super in z4,/,Blocked,Blocked,Reception,TRUE,FALSE,4,2,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,131,1228,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,XX,Super in z4,/,Blocked,Blocked,Reception,TRUE,FALSE,4,2,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,132,1234,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,XX,Super in z4,!,Blocked for reattack,In Play,Reception,TRUE,FALSE,4,2,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,132,1238,OLS-DAI,18,Daisy Olsen,#18 - Daisy Olsen,XV,Super in z2,-,"Poor, easily dug",Negative,Transition sideout,FALSE,TRUE,2,4,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,133,1256,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,X1,High ball z4,#,Winning attack,Kill,Reception,TRUE,FALSE,4,1,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,135,1269,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,XX,Super in z4,#,Winning attack,Kill,Reception,TRUE,FALSE,4,5,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,138,1294,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,X1,High ball z4,=,Error,Error,Reception,TRUE,FALSE,4,NA,NA
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,140,1301,BLA-LEN,1,Leni Blanke,#1 - Leni Blanke,XV,Super in z2,=,Error,Error,Reception,TRUE,FALSE,2,9,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,142,1313,KOM-KAL,11,Kalyssa Komori,#11 - Kalyssa Komori,X1,High ball z4,-,"Poor, easily dug",Negative,Transition breakpoint,FALSE,TRUE,4,2,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,143,1330,SAJ-SON,8,Sona Sajeev,#8 - Sona Sajeev,C8,Slide to pin,/,Blocked,Blocked,Transition breakpoint,FALSE,TRUE,2,4,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,144,1338,SAJ-SON,8,Sona Sajeev,#8 - Sona Sajeev,C5,P?,!,Blocked for reattack,In Play,Reception,TRUE,FALSE,3,3,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,144,1342,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,XX,Super in z4,-,"Poor, easily dug",Negative,Transition sideout,FALSE,TRUE,4,2,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,144,1349,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,X1,High ball z4,-,"Poor, easily dug",Negative,Transition sideout,FALSE,TRUE,4,6,NA
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,144,1356,FEH-ANY,12,Anya Fehr,#12 - Anya Fehr,ZZ,Setter Dump,-,"Poor, easily dug",Negative,Transition sideout,FALSE,TRUE,2,8,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,144,1361,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,XX,Super in z4,#,Winning attack,Kill,Transition sideout,FALSE,TRUE,4,1,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,146,1383,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,XX,Super in z4,-,"Poor, easily dug",Negative,Reception,TRUE,FALSE,4,7,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,147,1394,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,X1,High ball z4,-,"Poor, easily dug",Negative,Reception,TRUE,FALSE,4,9,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,147,1400,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,XX,Super in z4,#,Winning attack,Kill,Transition sideout,FALSE,TRUE,4,6,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,149,1411,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,XX,Super in z4,#,Winning attack,Kill,Reception,TRUE,FALSE,4,1,A
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,151,1425,ABU-CHR,2,Christine Abu,#2 - Christine Abu,C5,P?,#,Winning attack,Kill,Reception,TRUE,FALSE,3,8,A
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,154,1446,SAJ-SON,8,Sona Sajeev,#8 - Sona Sajeev,X5,p2 attacker combination in front of setter,#,Winning attack,Kill,Reception,TRUE,FALSE,3,7,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,156,1465,FEH-ANY,12,Anya Fehr,#12 - Anya Fehr,ZZ,Setter Dump,#,Winning attack,Kill,Reception,TRUE,FALSE,2,3,D
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,160,1486,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,XX,Super in z4,-,"Poor, easily dug",Negative,Reception,TRUE,FALSE,4,9,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,161,1498,SAJ-SON,8,Sona Sajeev,#8 - Sona Sajeev,C6,Til,-,"Poor, easily dug",Negative,Reception,TRUE,FALSE,2,4,D
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,165,1527,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,X1,High ball z4,#,Winning attack,Kill,Reception,TRUE,FALSE,4,6,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,167,1548,BLA-LEN,1,Leni Blanke,#1 - Leni Blanke,X8,High ball z2,+,"Positive, good attack",Positive,Transition breakpoint,FALSE,TRUE,2,9,D
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,168,1557,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,X1,High ball z4,/,Blocked,Blocked,Reception,TRUE,FALSE,4,2,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,169,1564,ABU-CHR,2,Christine Abu,#2 - Christine Abu,Z3,Attack on 3rd Touch,-,"Poor, easily dug",Negative,Reception,TRUE,FALSE,3,3,A
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,169,1571,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,XX,Super in z4,/,Blocked,Blocked,Transition sideout,FALSE,TRUE,4,2,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,170,1577,ABU-CHR,2,Christine Abu,#2 - Christine Abu,C5,P?,#,Winning attack,Kill,Reception,TRUE,FALSE,3,7,D
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,172,1599,KOM-KAL,11,Kalyssa Komori,#11 - Kalyssa Komori,X1,High ball z4,!,Blocked for reattack,In Play,Reception,TRUE,FALSE,4,2,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,175,1614,BLA-LEN,1,Leni Blanke,#1 - Leni Blanke,XV,Super in z2,#,Winning attack,Kill,Reception,TRUE,FALSE,2,1,A
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,177,1632,EVJ-REE,21,Reese Evjen,#21 - Reese Evjen,X1,High ball z4,/,Blocked,Blocked,Reception,TRUE,FALSE,4,2,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,179,1640,ABU-CHR,2,Christine Abu,#2 - Christine Abu,C8,Slide to pin,#,Winning attack,Kill,Reception,TRUE,FALSE,2,8,D
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,183,1664,EVJ-REE,21,Reese Evjen,#21 - Reese Evjen,X1,High ball z4,-,"Poor, easily dug",Negative,Reception,TRUE,FALSE,4,3,A
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,183,1670,SAJ-SON,8,Sona Sajeev,#8 - Sona Sajeev,C5,P?,-,"Poor, easily dug",Negative,Transition sideout,FALSE,TRUE,3,4,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,184,1684,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,XX,Super in z4,-,"Poor, easily dug",Negative,Transition breakpoint,FALSE,TRUE,4,9,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,185,1700,FEH-ANY,12,Anya Fehr,#12 - Anya Fehr,ZZ,Setter Dump,#,Winning attack,Kill,Reception,TRUE,FALSE,3,7,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,187,1717,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,X1,High ball z4,-,"Poor, easily dug",Negative,Transition breakpoint,FALSE,TRUE,4,2,A
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,190,1735,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,X1,High ball z4,-,"Poor, easily dug",Negative,Reception,TRUE,FALSE,4,6,A
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,190,1742,CHR-JAS,14,Jasmine Chretien,#14 - Jasmine Chretien,XX,Super in z4,/,Blocked,Blocked,Transition sideout,FALSE,TRUE,4,2,B
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,191,1748,BLA-LEN,1,Leni Blanke,#1 - Leni Blanke,XV,Super in z2,-,"Poor, easily dug",Negative,Reception,TRUE,FALSE,2,6,C
+2026-27,_2026_11_28_uoc_twu,&2026-11-28 UoC-TWU.dvw,University of Calgary,192,1757,SAJ-SON,8,Sona Sajeev,#8 - Sona Sajeev,V8,High Ball Backspike A,#,Winning attack,Kill,Reception,TRUE,FALSE,9,5,A
