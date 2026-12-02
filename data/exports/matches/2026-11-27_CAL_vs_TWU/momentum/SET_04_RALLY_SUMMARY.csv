@@ -1,0 +1,41 @@
+set_number,rally_number,point_id,serving_team,home_score_before,visiting_score_before,home_score_after,visiting_score_after,ending_skill,ending_action,ending_skill_team,ending_skill_player,ending_skill_jersey_number,point_scoring_action,point_scoring_team,point_scoring_player,point_scoring_jersey_number,point_type,point_won_by
+4,1,143,University of Calgary,0,0,1,0,Attack,Attack Error,Trinity Western University,Isabella Stothart,9,Attack Error,,,,UNEARNED,University of Calgary
+4,2,144,University of Calgary,1,0,1,1,Attack,Attack Error,University of Calgary,Jasmine Chretien,14,Attack Error,,,,UNEARNED,Trinity Western University
+4,3,145,Trinity Western University,1,1,1,2,Block,Block,Trinity Western University,Maryn Boldon,3,Block,Trinity Western University,Maryn Boldon,3,EARNED,Trinity Western University
+4,4,146,Trinity Western University,1,2,1,3,Attack,Kill,Trinity Western University,Sydney Seida,6,Kill,Trinity Western University,Sydney Seida,6,EARNED,Trinity Western University
+4,5,147,Trinity Western University,1,3,1,4,Dig,Dig Error,University of Calgary,Evvia Belireau,4,Kill,Trinity Western University,Maryn Boldon,3,EARNED,Trinity Western University
+4,6,148,Trinity Western University,1,4,1,5,Reception,Reception Error,University of Calgary,Narelle Arnold,6,Ace,Trinity Western University,Tayana Dmitruk,10,EARNED,Trinity Western University
+4,7,149,Trinity Western University,1,5,2,5,Serve,Serve Error,Trinity Western University,Tayana Dmitruk,10,Serve Error,,,,UNEARNED,University of Calgary
+4,8,150,University of Calgary,2,5,2,6,Serve,Serve Error,University of Calgary,Narelle Arnold,6,Serve Error,,,,UNEARNED,Trinity Western University
+4,9,151,Trinity Western University,2,6,2,7,Reception,Reception Error,University of Calgary,Jasmine Chretien,14,Ace,Trinity Western University,Maryn Boldon,3,EARNED,Trinity Western University
+4,10,152,Trinity Western University,2,7,2,8,Dig,Dig Error,University of Calgary,Anya Fehr,12,Kill,Trinity Western University,Brooke Fermaniuk,7,EARNED,Trinity Western University
+4,12,154,Trinity Western University,2,8,2,9,Reception,Reception Error,University of Calgary,Reese Evjen,21,Ace,Trinity Western University,Maryn Boldon,3,EARNED,Trinity Western University
+4,14,156,Trinity Western University,2,9,3,9,Dig,Dig Error,Trinity Western University,Maryn Boldon,3,Kill,University of Calgary,Jasmine Chretien,14,EARNED,University of Calgary
+4,15,157,University of Calgary,3,9,4,9,Block,Block Error,Trinity Western University,Tayana Dmitruk,10,Block Error,,,,UNEARNED,University of Calgary
+4,16,158,University of Calgary,4,9,4,10,Block,Block Error,University of Calgary,Anya Fehr,12,Block Error,,,,UNEARNED,Trinity Western University
+4,17,159,Trinity Western University,4,10,5,10,Block,Block Error,Trinity Western University,Sydney Seida,6,Block Error,,,,UNEARNED,University of Calgary
+4,18,160,University of Calgary,5,10,5,11,Attack,Kill,Trinity Western University,Sydney Seida,6,Kill,Trinity Western University,Sydney Seida,6,EARNED,Trinity Western University
+4,19,161,Trinity Western University,5,11,6,11,Serve,Serve Error,Trinity Western University,Sydney Seida,6,Serve Error,,,,UNEARNED,University of Calgary
+4,20,162,University of Calgary,6,11,6,12,Dig,Dig Error,University of Calgary,Christine Abu,2,Kill,Trinity Western University,Brooke Fermaniuk,7,EARNED,Trinity Western University
+4,21,163,Trinity Western University,6,12,7,12,Dig,Dig Error,Trinity Western University,Brielle Vanderkooi,12,Dig Error,,,,UNEARNED,University of Calgary
+4,22,164,University of Calgary,7,12,7,13,Attack,Kill,Trinity Western University,Maryn Boldon,3,Kill,Trinity Western University,Maryn Boldon,3,EARNED,Trinity Western University
+4,23,165,Trinity Western University,7,13,8,13,Dig,Dig Error,Trinity Western University,Sydney Seida,6,Kill,University of Calgary,Leni Blanke,1,EARNED,University of Calgary
+4,24,166,University of Calgary,8,13,8,14,Serve,Serve Error,University of Calgary,Reese Evjen,21,Serve Error,,,,UNEARNED,Trinity Western University
+4,25,167,Trinity Western University,8,14,8,15,Reception,Reception Error,University of Calgary,Evvia Belireau,4,Ace,Trinity Western University,Tayana Dmitruk,10,EARNED,Trinity Western University
+4,26,168,Trinity Western University,8,15,9,15,Serve,Serve Error,Trinity Western University,Tayana Dmitruk,10,Serve Error,,,,UNEARNED,University of Calgary
+4,27,169,University of Calgary,9,15,10,15,Block,Block Error,Trinity Western University,Sydney Seida,6,Block Error,,,,UNEARNED,University of Calgary
+4,28,170,University of Calgary,10,15,10,16,Block,Block Error,University of Calgary,Leni Blanke,1,Block Error,,,,UNEARNED,Trinity Western University
+4,30,172,Trinity Western University,10,16,10,17,Reception,Reception Error,University of Calgary,Reese Evjen,21,Ace,Trinity Western University,Maryn Boldon,3,EARNED,Trinity Western University
+4,31,173,Trinity Western University,10,17,10,18,Block,Block Error,University of Calgary,Christine Abu,2,Block Error,,,,UNEARNED,Trinity Western University
+4,32,174,Trinity Western University,10,18,10,19,Attack,Kill,Trinity Western University,Sydney Seida,6,Kill,Trinity Western University,Sydney Seida,6,EARNED,Trinity Western University
+4,34,176,Trinity Western University,10,19,11,19,Serve,Serve Error,Trinity Western University,Maryn Boldon,3,Serve Error,,,,UNEARNED,University of Calgary
+4,35,177,University of Calgary,11,19,11,20,Block,Block Error,University of Calgary,Jasmine Chretien,14,Block Error,,,,UNEARNED,Trinity Western University
+4,36,178,Trinity Western University,11,20,12,20,Serve,Serve Error,Trinity Western University,Claire Pakulak,4,Serve Error,,,,UNEARNED,University of Calgary
+4,37,179,University of Calgary,12,20,12,21,Dig,Dig Error,University of Calgary,Anya Fehr,12,Dig Error,,,,UNEARNED,Trinity Western University
+4,38,180,Trinity Western University,12,21,13,21,Dig,Dig Error,Trinity Western University,Maryn Boldon,3,Kill,University of Calgary,Christine Abu,2,EARNED,University of Calgary
+4,39,181,University of Calgary,13,21,13,22,Dig,Dig Error,University of Calgary,Jasmine Chretien,14,Kill,Trinity Western University,London Krahn,11,EARNED,Trinity Western University
+4,40,182,Trinity Western University,13,22,14,22,Serve,Serve Error,Trinity Western University,Brooke Fermaniuk,7,Serve Error,,,,UNEARNED,University of Calgary
+4,41,183,University of Calgary,14,22,14,23,Attack,Attack Error,University of Calgary,Reese Evjen,21,Attack Error,,,,UNEARNED,Trinity Western University
+4,42,184,Trinity Western University,14,23,14,24,Block,Block,Trinity Western University,Isabella Stothart,9,Block,Trinity Western University,Isabella Stothart,9,EARNED,Trinity Western University
+4,43,185,Trinity Western University,14,24,15,24,Attack,Attack Error,Trinity Western University,Isabella Stothart,9,Attack Error,,,,UNEARNED,University of Calgary
+4,44,186,University of Calgary,15,24,15,25,Attack,Kill,Trinity Western University,Maryn Boldon,3,Kill,Trinity Western University,Maryn Boldon,3,EARNED,Trinity Western University
