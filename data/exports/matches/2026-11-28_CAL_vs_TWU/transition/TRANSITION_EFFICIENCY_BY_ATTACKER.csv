@@ -1,0 +1,26 @@
+match_id,transition_trigger_type,attack_player_name,attack_player_number,roster_role,attacker_front_back_status,attack_attempts,rallies,kills,attack_errors_or_blocked,positive_attacks,attack_efficiency,uofc_rally_wins,rally_point_conversion,attack_record_rally_win_rate,phase_discrepancies
+_2026_11_28_uoc_twu,RECEPTION_FIRST_BALL,Jasmine Chretien,14,middle,Front Row,23,23,7,5,0,0.08695652173913043,12,0.5217391304347826,0.5217391304347826,0
+_2026_11_28_uoc_twu,DIG,Jasmine Chretien,14,middle,Front Row,13,12,4,3,0,0.07692307692307693,8,0.6666666666666666,0.6923076923076923,0
+_2026_11_28_uoc_twu,RECEPTION_FIRST_BALL,Christine Abu,2,middle,Front Row,10,10,7,1,0,0.6,8,0.8,0.8,0
+_2026_11_28_uoc_twu,RECEPTION_FIRST_BALL,Leni Blanke,1,outside,Front Row,9,9,6,2,0,0.4444444444444444,6,0.6666666666666666,0.6666666666666666,0
+_2026_11_28_uoc_twu,DIG,Kalyssa Komori,11,outside,Front Row,6,6,3,1,0,0.3333333333333333,4,0.6666666666666666,0.6666666666666666,0
+_2026_11_28_uoc_twu,DIG,Sona Sajeev,8,opposite,Front Row,6,6,1,2,0,-0.16666666666666666,4,0.6666666666666666,0.6666666666666666,0
+_2026_11_28_uoc_twu,RECEPTION_FIRST_BALL,Sona Sajeev,8,opposite,Front Row,6,6,2,0,0,0.3333333333333333,5,0.8333333333333334,0.8333333333333334,0
+_2026_11_28_uoc_twu,DIG,Leni Blanke,1,outside,Front Row,4,4,0,1,1,-0.25,1,0.25,0.25,0
+_2026_11_28_uoc_twu,RECEPTION_FIRST_BALL,Daisy Olsen,18,opposite,Front Row,4,4,3,1,0,0.5,3,0.75,0.75,0
+_2026_11_28_uoc_twu,RECEPTION_FIRST_BALL,Julia Tuckwood,15,outside,Front Row,4,3,0,2,1,-0.5,0,0,0,1
+_2026_11_28_uoc_twu,RECEPTION_FIRST_BALL,Kalyssa Komori,11,outside,Front Row,4,4,1,0,0,0.25,3,0.75,0.75,0
+_2026_11_28_uoc_twu,DIG,Julia Tuckwood,15,outside,Front Row,3,3,0,0,0,0,1,0.3333333333333333,0.3333333333333333,0
+_2026_11_28_uoc_twu,FREEBALL,Sona Sajeev,8,opposite,Front Row,3,3,0,1,0,-0.3333333333333333,1,0.3333333333333333,0.3333333333333333,0
+_2026_11_28_uoc_twu,RECEPTION_FIRST_BALL,Reese Evjen,21,outside,Front Row,3,3,0,1,0,-0.3333333333333333,1,0.3333333333333333,0.3333333333333333,0
+_2026_11_28_uoc_twu,DIG,Anya Fehr,12,setter,Front Row,2,2,0,0,0,0,1,0.5,0.5,0
+_2026_11_28_uoc_twu,DIG,Christine Abu,2,middle,Front Row,2,2,0,0,0,0,1,0.5,0.5,0
+_2026_11_28_uoc_twu,FREEBALL,Christine Abu,2,middle,Front Row,2,2,1,0,0,0.5,2,1,1,0
+_2026_11_28_uoc_twu,FREEBALL,Jasmine Chretien,14,middle,Front Row,2,2,1,1,0,0,1,0.5,0.5,0
+_2026_11_28_uoc_twu,RECEPTION_FIRST_BALL,Anya Fehr,12,setter,Front Row,2,2,2,0,0,1,2,1,1,0
+_2026_11_28_uoc_twu,DIG,Daisy Olsen,18,opposite,Front Row,1,1,0,0,0,0,0,0,0,0
+_2026_11_28_uoc_twu,FREEBALL,Anya Fehr,12,setter,Front Row,1,1,0,0,0,0,1,1,1,0
+_2026_11_28_uoc_twu,FREEBALL,Kalyssa Komori,11,outside,Front Row,1,1,0,0,0,0,0,0,0,0
+_2026_11_28_uoc_twu,NO_LINKED_SET,Sona Sajeev,8,opposite,Front Row,1,1,1,0,0,1,1,1,1,0
+_2026_11_28_uoc_twu,RECEPTION_FIRST_BALL,Kalyssa Komori,11,outside,Back Row,1,1,0,0,0,0,0,0,0,0
+_2026_11_28_uoc_twu,RECEPTION_FIRST_BALL,Sona Sajeev,8,opposite,Back Row,1,1,1,0,0,1,1,1,1,0
